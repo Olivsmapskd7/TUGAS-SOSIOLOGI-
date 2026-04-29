@@ -1,0 +1,2 @@
+# TUGAS-SOSIOLOGI-
+analisis kasus BANK BNI dan SUSTER NATALIA 
